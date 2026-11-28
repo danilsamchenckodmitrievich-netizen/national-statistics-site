@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>National Statistics of Aurelia — Aurelia Stats</title>
+<meta name="description" content="Official statistics of Aurelia: population, economy, labour, prices, health and regions. Figures for 2019–2025, with charts and tables.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">A</span>
+      <span class="brand-text"><strong>Aurelia Stats</strong><small>National Statistics of Aurelia</small></span>
+    </a>
+    <button id="navToggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="mainNav">Menu ☰</button>
+    <nav id="mainNav" class="main-nav" aria-label="Sections">
+      <a href="#/" data-route="">Home</a>
+      <a href="#/population" data-route="population">Population</a>
+      <a href="#/economy" data-route="economy">Economy</a>
+      <a href="#/labour" data-route="labour">Labour</a>
+      <a href="#/prices" data-route="prices">Prices</a>
+      <a href="#/health" data-route="health">Health</a>
+      <a href="#/regions" data-route="regions">Regions</a>
+    </nav>
+    <div class="top-controls">
+      <label class="year-label">Year
+        <select id="yearSelect" aria-label="Reference year"></select>
+      </label>
+      <button id="themeToggle" class="theme-btn" type="button" aria-label="Switch dark or light theme">◐ Dark</button>
+    </div>
+  </div>
+</header>
+<div class="notice wrap"><strong>Latest release:</strong> Population &amp; Economy 2025 — published 12 Nov 2025. All figures are for Aurelia, an invented country created for this site; sources are the Aurelia Statistical Office, annual surveys 2019–2025.</div>
+<main id="app" class="wrap"></main>
+<footer>
+  <div class="wrap foot-grid">
+    <div><strong>Aurelia Statistical Office</strong><br>1 Harbour Square, Port Aurelia<br>Figures: Annual Statistical Yearbook 2025. Next release: 14 Jan 2026.</div>
+    <div><strong>About the data</strong><br>Every figure on this site comes from the tables in <code>data.js</code>. Years 2019–2025. No data leaves your browser; the site works offline.</div>
+    <div><strong>Help</strong><br><a href="#/regions">Compare regions</a> · <a href="#/prices">Price index</a> · <a href="#/health">Health indicators</a><br>Use the year selector at the top to change every figure on the page.</div>
+  </div>
+  <p class="wrap small">© 2025 Aurelia Statistical Office — an original, invented country. Not affiliated with any real national statistics office.</p>
+</footer>
+</body>
+</html>
